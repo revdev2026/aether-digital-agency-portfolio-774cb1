@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AETHER | Digital Agency</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="logo">AETHER<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#work">Work</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact" class="btn-primary">Let's Talk</a></li>
+            </ul>
+            <button class="mobile-toggle"><i data-lucide="menu"></i></button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="glow-bg"></div>
+            <div class="container hero-content">
+                <span class="badge reveal">Digital Experience Agency</span>
+                <h1 class="reveal">We build the <span class="gradient-text">future</span> of digital products.</h1>
+                <p class="reveal">Combining strategy, design, and engineering to create world-class experiences that move businesses forward.</p>
+                <div class="hero-btns reveal">
+                    <a href="#work" class="btn-primary">View Projects</a>
+                    <a href="#services" class="btn-secondary">Our Services</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>What We Do</h2>
+                    <p>Comprehensive solutions for modern brands.</p>
+                </div>
+                <div class="grid">
+                    <div class="card reveal">
+                        <i data-lucide="layers" class="icon"></i>
+                        <h3>Product Design</h3>
+                        <p>User-centric interfaces that are meaningful and intuitive to use.</p>
+                    </div>
+                    <div class="card reveal">
+                        <i data-lucide="code" class="icon"></i>
+                        <h3>Development</h3>
+                        <p>Scalable, performance-optimized code using the latest web standards.</p>
+                    </div>
+                    <div class="card reveal">
+                        <i data-lucide="zap" class="icon"></i>
+                        <h3>Brand Strategy</h3>
+                        <p>Defining your unique voice and positioning in a crowded market.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="work" class="work section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Selected Work</h2>
+                </div>
+                <div class="work-grid">
+                    <div class="work-card reveal">
+                        <div class="work-img" style="background: linear-gradient(45deg, #1e3a8a, #3b82f6)"></div>
+                        <div class="work-info">
+                            <h4>Solaris App</h4>
+                            <span>Fintech Solution</span>
+                        </div>
+                    </div>
+                    <div class="work-card reveal">
+                        <div class="work-img" style="background: linear-gradient(45deg, #115e59, #2dd4bf)"></div>
+                        <div class="work-info">
+                            <h4>Nova E-com</h4>
+                            <span>Luxury Fashion</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="contact-card reveal">
+                    <div class="contact-text">
+                        <h2>Ready to scale?</h2>
+                        <p>Tell us about your project and let's make something amazing together.</p>
+                    </div>
+                    <form class="contact-form">
+                        <input type="text" placeholder="Name" required>
+                        <input type="email" placeholder="Email" required>
+                        <textarea placeholder="Message" rows="4" required></textarea>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo">AETHER<span>.</span></div>
+                <p>&copy; 2024 AETHER Digital. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
